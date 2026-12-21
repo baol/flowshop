@@ -13,6 +13,9 @@ permutation flowshop problem, makespan objective. All 240 were run.
 `results.csv` (separator `;`) has one row per instance with these values and the job sequence
 (jobs numbered from 1), so every makespan can be recomputed from the instance file.
 
+How these results were obtained, and what went wrong on the way, is written up at
+[100allora.it/texts/flowshop-results](https://100allora.it/texts/flowshop-results/).
+
 ## Overall
 
 | | instances | improved | matched | missed | mean gap |
